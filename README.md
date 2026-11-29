@@ -40,10 +40,10 @@ node cli/makefun.mjs grade-local --kit . --bot <path-to-this-repo> --driver proc
 
 ## Layout
 
-- `solve.js` — the entry.
-- `entry/` — the runnable bot dir (`main.ts`, `solve.js`, `package.json`).
+- `solve.js` + `main.ts` at the root — the entry (`main.ts` is the kit
+  driver, copied unchanged; `solve.js` is the faster module).
+- `entry/` — the same files as a runnable bot dir, used for local
+  grade-local runs.
 - `scripts/` — timing, practice comparison and fuzz harnesses.
 - `verify/` — property checkers, the ledger (`ledger.tsv`) and failing
   runs (`red/`).
-- `.100x/` — the 100x run record (prompt, challenges, verification ledger,
-  review rounds, report).
