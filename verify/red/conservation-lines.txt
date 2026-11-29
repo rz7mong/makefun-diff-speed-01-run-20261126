@@ -1,0 +1,3 @@
+DEFECT: first leading context line of each hunk is dropped
+FAIL conservation-lines: patch does not rebuild new text for old="a\n" new="a\na"
+FAIL conservation-lines: patch does not rebuild new text for old="a\n" new="a\nb\n"

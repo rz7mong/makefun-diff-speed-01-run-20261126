@@ -1,0 +1,3 @@
+DEFECT: backtrack tie-break flipped (insertion wins ties instead of deletion)
+FAIL output-identical: old="a\nb\n" new="b\na\n"
+FAIL output-identical: old="a\nb\n" new="b\na\na\n"

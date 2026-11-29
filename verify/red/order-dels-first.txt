@@ -1,0 +1,3 @@
+DEFECT: change runs emit insertions before deletions
+FAIL order-dels-first: insertion before deletion in old="a\n" new="a"
+FAIL order-dels-first: insertion before deletion in old="a\n" new="b\n"

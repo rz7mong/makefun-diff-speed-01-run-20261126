@@ -1,0 +1,5 @@
+DEFECT: backtrack tie-break flipped (insertion wins ties instead of deletion)
+  first diff at char 66: mine="-a\n=b\n+a\n" ref="+b\n=a\n-b\n"
+MISMATCH edge move-block
+  first diff at char 66: mine="-1\n-2\n-3\n=4\n=5\n=6\n+1\n+2\n+3\n" ref="+4\n+5\n+6\n=1\n=2\n=3\n-4\n-5\n-6\n"
+checked=36 failed=10

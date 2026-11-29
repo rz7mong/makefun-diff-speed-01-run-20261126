@@ -1,0 +1,3 @@
+DEFECT: header hunks count is one too high
+FAIL identical-header-only: identical texts did not return the header alone for ""
+FAIL identical-header-only: identical texts did not return the header alone for "a\n"

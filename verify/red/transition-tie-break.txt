@@ -1,0 +1,18 @@
+DEFECT: backtrack tie-break flipped (insertion wins ties instead of deletion)
+current code vs expected.json: 0/4
+flipped tie-break vs expected.json: 4/4
+FAIL transition-tie-break: current code 0/4, flipped tie-break 4/4
+
+--- Flipped tie-break, practice cases (case ids g-0001..g-0004) ---
+case g-0001: match=false ref=710ms mine=372ms speedup=1.91x
+  first diff at char 5273: mine="-favoixne_brarucelzen serlo wycelostzen jolo celhysershi;\r\n=        zenzenzenel shikamiwy_faelmine jopapa mirupaum_facel" ref="+        zenzenzenel shikamiwy_faelmine jopapa mirupaum_facelquimi dorixkaka_paguser;\r\n=favoixne_brarucelzen serlo wycel"
+case g-0002: match=false ref=550ms mine=239ms speedup=2.30x
+  first diff at char 288: mine="-    ixmimi dorkaumqui elostjo panezen hyhyixmi_umvoost =>\n=ostelgu gubra ixumbra_joshi voruzenpa votahy ruvo hyhyixmi p" ref="+ostelgu gubra ixumbra_joshi voruzenpa votahy ruvo hyhyixmi paguser,\n=    ixmimi dorkaumqui elostjo panezen hyhyixmi_umv"
+case g-0003: match=false ref=413ms mine=470ms speedup=0.88x
+  first diff at char 6514: mine="-      quitavogu_umfajoum umwywyel;\n=    pahywycel paostshi bracelru necel taostguser kaixixfa dornedorjo hyumjo {\n+    " ref="+    pahywycel paostshi bracelru necel taostguser kaixixfa dornedorjo hyumjo {\n=      quitavogu_umfajoum umwywyel;\n-    "
+case g-0004: match=false ref=572ms mine=360ms speedup=1.59x
+  first diff at char 2989: mine="-bradorrubra kaixjoru celruzen brabra ixumdor lowyta\n=  }\n+bradorrubra kaixjoru celruzen brabra ixumdor lowyta\n=      sh" ref="+  }\n=bradorrubra kaixjoru celruzen brabra ixumdor lowyta\n-  }\n=      shihycel_ostgulozen bralolo hyixel dorpa zenjoceli"
+TOTAL ref=2244ms mine=1442ms speedup=1.56x allMatch=false
+
+--- Flipped tie-break, grade-local on the flipped bot dir ---
+flipped grade-local: finished earned 0 / 4 scores {"cases_passed":0,"cases_total":4,"passed":0}

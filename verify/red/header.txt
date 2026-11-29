@@ -1,0 +1,4 @@
+DEFECT: header hunks count is one too high
+FAIL header-counts: hunks=1 counted=0
+pairs=841 failures=841
+FAILURES PRESENT

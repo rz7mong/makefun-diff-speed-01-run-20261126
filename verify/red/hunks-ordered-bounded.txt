@@ -1,0 +1,6 @@
+DEFECT: hunks are emitted in reverse order
+FAIL hunks-ordered-bounded: case g-0001
+FAIL hunks-ordered-bounded: case g-0002
+FAIL hunks-ordered-bounded: case g-0003
+FAIL hunks-ordered-bounded: case g-0004
+4 FAILURES

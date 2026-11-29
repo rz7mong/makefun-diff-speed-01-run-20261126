@@ -1,0 +1,7 @@
+DEFECT: search capped at d=10, never reaches both ends
+FAIL same input twice returns the same string
+FAIL practice cases agree with expected.json (4/4)
+FAIL all-different 5000 lines returns
+     (D=10000 took 5ms)
+ok   single middle diff is one hunk, 1 deleted, 1 inserted
+3 FAILURES

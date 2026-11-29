@@ -1,0 +1,54 @@
+ts	id	event	commit	hash	note	result
+2026-11-28T16:39:28Z	tiny-exhaustive	add	no-commit	37ebb85f865c8604	run(input) equals diffPatch(input) for every pair of texts up to 3 lines over {a,b}, with and without a trailing newline	unchecked
+2026-11-28T16:39:31Z	header-counts	add	no-commit	37ebb85f865c8604	the header old/new/hunks/deleted/inserted match the patch body on every checked pair	unchecked
+2026-11-28T16:39:34Z	order-dels-first	add	no-commit	37ebb85f865c8604	within each change run, deletions precede insertions	unchecked
+2026-11-28T16:39:35Z	output-identical-sampled	add	no-commit	37ebb85f865c8604	run(input) equals diffPatch(input) on 40 generated cases and 28 hand-built edges	unchecked
+2026-11-28T16:39:37Z	precondition-valid-inputs	add	no-commit	37ebb85f865c8604	run throws TypeError unless input is {old,new} strings, matching the reference	unchecked
+2026-11-28T16:39:40Z	liveness-terminates	add	no-commit	37ebb85f865c8604	run returns for every input, including D=10,000, and the same input twice returns the same string	unchecked
+2026-11-28T16:39:43Z	transition-tie-break	add	no-commit	37ebb85f865c8604	on a deletion/insertion tie the deletion is chosen	unchecked
+2026-11-28T16:40:40Z	tiny-exhaustive	run	no-commit	37ebb85f865c8604	exit 0, 1.1 s	holds
+2026-11-28T16:40:41Z	header-counts	run	no-commit	37ebb85f865c8604	exit 0, 1.2 s	holds
+2026-11-28T16:40:42Z	order-dels-first	run	no-commit	37ebb85f865c8604	exit 0, 0.9 s	holds
+2026-11-28T16:40:43Z	output-identical-sampled	run	no-commit	37ebb85f865c8604	exit 0, 133.5 s	holds
+2026-11-28T16:42:57Z	precondition-valid-inputs	run	no-commit	37ebb85f865c8604	exit 0, 142.6 s	holds
+2026-11-28T16:45:19Z	liveness-terminates	run	no-commit	37ebb85f865c8604	exit 0, 19.1 s	holds
+2026-11-28T16:45:38Z	transition-tie-break	run	no-commit	37ebb85f865c8604	exit 0, 11.2 s	holds
+2026-11-28T16:49:07Z	conservation-lines	add	no-commit	37ebb85f865c8604	the patch, applied to the old text, rebuilds the new text	unchecked
+2026-11-28T16:49:07Z	hunks-ordered-bounded	add	no-commit	37ebb85f865c8604	hunks are in increasing old-line order, non-overlapping, and their @ ranges lie inside the texts	unchecked
+2026-11-28T16:49:07Z	identical-header-only	add	no-commit	37ebb85f865c8604	identical texts return the header line alone, hunks=0	unchecked
+2026-11-28T16:49:08Z	purity	add	no-commit	37ebb85f865c8604	run() is pure: no file, env, clock, random or network access	unchecked
+2026-11-28T16:49:08Z	tiny-exhaustive	amend	no-commit	37ebb85f865c8604	was {"property":"run(input) equals diffPatch(input) for every pair of texts up to 3 lines over {a,b}, with and without a trailing newline","covers":"solve.js","command":"node verify/check-tiny.mjs","level":"exhaustive"} evidence: property attack widened the alphabet from {a,b} to {a,b,c}: 841 pairs became 6241, still all passing	unchecked
+2026-11-28T16:49:10Z	conservation-lines	run	no-commit	37ebb85f865c8604	exit 0, 0.6 s	holds
+2026-11-28T16:49:11Z	hunks-ordered-bounded	run	no-commit	37ebb85f865c8604	exit 0, 2 s	holds
+2026-11-28T16:49:13Z	identical-header-only	run	no-commit	37ebb85f865c8604	exit 0, 0.6 s	holds
+2026-11-28T16:49:14Z	purity	run	no-commit	37ebb85f865c8604	exit 0, 0.2 s	holds
+2026-11-28T16:49:14Z	tiny-exhaustive	run	no-commit	37ebb85f865c8604	exit 0, 0.5 s	holds
+2026-11-28T16:52:15Z	tiny-exhaustive	run	no-commit	37ebb85f865c8604	exit 0, 0.5 s	holds
+2026-11-28T16:58:33Z	tiny-exhaustive	run	no-commit	5162194152bc2353	exit 0, 0.5 s	holds
+2026-11-28T16:58:34Z	header-counts	run	no-commit	5162194152bc2353	exit 0, 0.5 s	holds
+2026-11-28T16:58:34Z	order-dels-first	run	no-commit	5162194152bc2353	exit 0, 0.6 s	holds
+2026-11-28T16:58:35Z	output-identical-sampled	run	no-commit	5162194152bc2353	exit 0, 33.1 s	holds
+2026-11-28T16:59:08Z	precondition-valid-inputs	run	no-commit	5162194152bc2353	exit 0, 35.9 s	holds
+2026-11-28T16:59:44Z	liveness-terminates	run	no-commit	5162194152bc2353	exit 0, 4.2 s	holds
+2026-11-28T16:59:48Z	transition-tie-break	run	no-commit	5162194152bc2353	exit 0, 3.3 s	holds
+2026-11-28T16:59:52Z	conservation-lines	run	no-commit	5162194152bc2353	exit 0, 0.8 s	holds
+2026-11-28T16:59:52Z	hunks-ordered-bounded	run	no-commit	5162194152bc2353	exit 0, 1.5 s	holds
+2026-11-28T16:59:54Z	identical-header-only	run	no-commit	5162194152bc2353	exit 0, 0.4 s	holds
+2026-11-28T16:59:54Z	purity	run	no-commit	5162194152bc2353	exit 0, 0.2 s	holds
+2026-11-28T17:00:02Z	tiny-exhaustive	sync	no-commit	5162194152bc2353	read the change: comment-only revert of the F2 exact-size table fix (lazy doubling growth restored); no behavior change; check passes	holds
+2026-11-28T17:00:03Z	header-counts	sync	no-commit	5162194152bc2353	read the change: comment-only revert of the F2 exact-size table fix (lazy doubling growth restored); no behavior change; check passes	holds
+2026-11-28T17:00:03Z	order-dels-first	sync	no-commit	5162194152bc2353	read the change: comment-only revert of the F2 exact-size table fix (lazy doubling growth restored); no behavior change; check passes	holds
+2026-11-28T17:00:03Z	output-identical-sampled	sync	no-commit	5162194152bc2353	read the change: comment-only revert of the F2 exact-size table fix (lazy doubling growth restored); no behavior change; check passes	holds
+2026-11-28T17:00:04Z	precondition-valid-inputs	sync	no-commit	5162194152bc2353	read the change: comment-only revert of the F2 exact-size table fix (lazy doubling growth restored); no behavior change; check passes	holds
+2026-11-28T17:00:04Z	liveness-terminates	sync	no-commit	5162194152bc2353	read the change: comment-only revert of the F2 exact-size table fix (lazy doubling growth restored); no behavior change; check passes	holds
+2026-11-28T17:00:05Z	transition-tie-break	sync	no-commit	5162194152bc2353	read the change: comment-only revert of the F2 exact-size table fix (lazy doubling growth restored); no behavior change; check passes	holds
+2026-11-28T17:00:05Z	conservation-lines	sync	no-commit	5162194152bc2353	read the change: comment-only revert of the F2 exact-size table fix (lazy doubling growth restored); no behavior change; check passes	holds
+2026-11-28T17:00:06Z	hunks-ordered-bounded	sync	no-commit	5162194152bc2353	read the change: comment-only revert of the F2 exact-size table fix (lazy doubling growth restored); no behavior change; check passes	holds
+2026-11-28T17:00:06Z	identical-header-only	sync	no-commit	5162194152bc2353	read the change: comment-only revert of the F2 exact-size table fix (lazy doubling growth restored); no behavior change; check passes	holds
+2026-11-28T17:00:06Z	purity	sync	no-commit	5162194152bc2353	read the change: comment-only revert of the F2 exact-size table fix (lazy doubling growth restored); no behavior change; check passes	holds
+2026-11-28T17:02:23Z	transition-tie-break	run	no-commit	5162194152bc2353	exit 0, 3 s	holds
+2026-11-28T17:08:00Z	waived-entry-main-ts	waive	no-commit		kit driver, copied unchanged from the kit; not my code, no product rule to extract	waived
+2026-11-28T17:08:00Z	waived-entry-solve-js	waive	no-commit		byte-identical copy of solve.js (same SHA), covered by the solve.js rows; a separate row would duplicate the hash	waived
+2026-11-28T17:08:01Z	waived-scripts-check-practice-mjs	waive	no-commit		test harnesses, not shipped code; no product rule to extract	waived
+2026-11-28T17:08:01Z	waived-scripts-fuzz-mjs	waive	no-commit		test harnesses, not shipped code; no product rule to extract	waived
+2026-11-28T17:08:01Z	waived-scripts-time-entry-py	waive	no-commit		test harnesses, not shipped code; no product rule to extract	waived

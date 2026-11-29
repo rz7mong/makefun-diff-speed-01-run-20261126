@@ -1,0 +1,4 @@
+DEFECT: change runs emit insertions before deletions
+FAIL order-dels-first: insertion before deletion in old="b\nb\nb" new="b\nb\nb\n"
+pairs=841 failures=488
+FAILURES PRESENT

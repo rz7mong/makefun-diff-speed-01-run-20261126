@@ -1,0 +1,4 @@
+DEFECT: backtrack tie-break flipped (insertion wins ties instead of deletion)
+FAIL output-identical: old="b\nb\na\n" new="b\na\nb\n"
+pairs=841 failures=56
+FAILURES PRESENT

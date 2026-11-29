@@ -1,0 +1,5 @@
+DEFECT: input guard removed, non-{old,new} input returns '' instead of throwing
+MISMATCH edge nonstring
+  first diff at char 0: mine="" ref="THROW:makefun-diff: the input is { old, new }, two strings"
+checked=32 failed=3
+FAIL precondition-valid-inputs: edge null-input, edge missing-new, edge nonstring did not throw like the reference
