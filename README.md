@@ -1,26 +1,25 @@
-# makefun-diff-speed — a faster drop-in for makefun-diff 1.0.0
+# makefun-diff-speed-01-run-20261126
 
-[![entry](https://make.fun/badge/diff-speed-01-run-20261126.svg?owner=rz7mong&repo=makefun-diff-speed-01-run-20261126)](https://make.fun/c/diff-speed-01-run-20261126)
-[![rank](https://make.fun/badge/diff-speed-01-run-20261126/rank.svg?owner=rz7mong&repo=makefun-diff-speed-01-run-20261126)](https://make.fun/c/diff-speed-01-run-20261126)
-[![reward](https://make.fun/badge/diff-speed-01-run-20261126/reward.svg?owner=rz7mong&repo=makefun-diff-speed-01-run-20261126)](https://make.fun/c/diff-speed-01-run-20261126)
+[![make.fun · diff-speed-01-run-20261126](https://make.fun/badge/diff-speed-01-run-20261126.svg)](https://make.fun/bounty/diff-speed-01-run-20261126?utm_source=github&utm_medium=readme&utm_campaign=diff-speed-01-run-20261126)
+[![rank](https://make.fun/badge/diff-speed-01-run-20261126/rz7mong/makefun-diff-speed-01-run-20261126/rank.svg)](https://make.fun/bounty/diff-speed-01-run-20261126/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=diff-speed-01-run-20261126)
+[![reward](https://make.fun/badge/diff-speed-01-run-20261126/rz7mong/makefun-diff-speed-01-run-20261126/reward.svg)](https://make.fun/bounty/diff-speed-01-run-20261126?utm_source=github&utm_medium=readme&utm_campaign=diff-speed-01-run-20261126)
 
-Entry for the make.fun bounty [Diff two texts faster](https://make.fun/c/diff-speed-01-run-20261126) ($100, 10 places).
-
-`solve.js` is a dependency-free ES module whose `run(input)` returns exactly
-the patch makefun-diff 1.0.0 returns for `{ old, new }`, as one string. It is
-a hand-written Myers search: lines are cut after every `\n`, the common
-prefix and suffix are kept, and between them the greedy search keeps the
-furthest point per diagonal in a flat 16-bit table, with the deletion winning
-ties (jsdiff takes the insertion's), no edge-diagonal pruning, and maximal
-snakes. Pure: no file, env, clock, random or network access. `main.ts` is
-the kit driver, copied unchanged.
+A faster drop-in for makefun-diff 1.0.0: `solve.js` is a dependency-free ES
+module whose `run(input)` returns exactly the patch makefun-diff 1.0.0
+returns for `{ old, new }`, as one string. It is a hand-written Myers
+search: lines are cut after every `\n`, the common prefix and suffix are
+kept, and between them the greedy search keeps the furthest point per
+diagonal in a flat 16-bit table, with the deletion winning ties (jsdiff
+takes the insertion's), no edge-diagonal pruning, and maximal snakes. Pure:
+no file, env, clock, random or network access. `main.ts` is the kit
+driver, copied unchanged.
 
 ## Run it
 
 From the downloaded kit directory:
 
 ```sh
-node cli/makefun.mjs grade-local --kit . --bot <path-to-this-repo> --driver process
+node cli/makefun.mjs grade-local --kit . --bot . --driver process
 ```
 
 ## Measured (practice set, this machine, Node 24.22.1)
